@@ -1,0 +1,255 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "thethird";
+    src: url(./Space/SpaceMono-BoldItalic.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "second";
+    src: url(./Space/SpaceMono-Bold.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "third";
+    src: url(./Space/SpaceMono-Regular.ttf) format("truetype");
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    min-width: 360px;
+    padding: 18px;
+
+    background: #121826;
+    color: #f8fafc;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    font-family: "third", monospace;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+input {
+    width: 100%;
+
+    padding: 11px 13px;
+
+    background: #273449;
+    color: #7dd3fc;
+
+    border: 2px solid #3b4d68;
+    border-radius: 8px;
+
+    outline: none;
+
+    font-family: "second", monospace;
+    font-size: 0.95rem;
+
+    margin-bottom: 12px;
+
+    transition: 0.2s ease;
+}
+
+input::placeholder {
+    color: #94a3b8;
+}
+
+input:focus {
+    border-color: #38bdf8;
+    background: #2d3c54;
+}
+
+
+/* =========================
+   MAIN BUTTONS
+========================= */
+
+button {
+    padding: 8px 13px;
+
+    background: #38bdf8;
+    color: #082f49;
+
+    border: none;
+    border-radius: 6px;
+
+    font-family: "second", monospace;
+    font-size: 0.78rem;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #7dd3fc;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================
+   MAIN CONTROLS
+========================= */
+
+#saveButton,
+#savetab,
+#deleteButton {
+    margin-right: 5px;
+    margin-bottom: 10px;
+}
+
+
+/* Save button */
+
+#saveButton {
+    background: #a3e635;
+    color: #1a2e05;
+}
+
+#saveButton:hover {
+    background: #bef264;
+}
+
+
+/* Save tab */
+
+#savetab {
+    background: #fbbf24;
+    color: #451a03;
+}
+
+#savetab:hover {
+    background: #fcd34d;
+}
+
+
+/* Clear all */
+
+#deleteButton {
+    background: #fb7185;
+    color: #4c0519;
+}
+
+#deleteButton:hover {
+    background: #fda4af;
+}
+
+
+/* =========================
+   LEAD LIST
+========================= */
+
+ul {
+    width: 100%;
+
+    list-style: none;
+
+    margin-top: 12px;
+
+    font-family: "third", monospace;
+}
+
+
+/* =========================
+   SAVED LEAD
+========================= */
+
+ul div {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px 11px;
+
+    margin-bottom: 8px;
+
+    background: #263449;
+
+    border: 1px solid #3b4d68;
+    border-radius: 9px;
+
+    transition: 0.2s ease;
+}
+
+ul div:hover {
+    background: #30415a;
+    border-color: #64748b;
+}
+
+
+/* =========================
+   LINK
+========================= */
+
+ul div a {
+    flex: 1;
+    min-width: 0;
+
+    color: #e0f2fe;
+
+    text-decoration: none;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    font-family: "thethird", monospace;
+    font-size: 0.82rem;
+}
+
+ul div a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   DELETE INDIVIDUAL
+========================= */
+
+ul div button {
+    flex-shrink: 0;
+
+    min-width: auto;
+
+    padding: 5px 9px;
+
+    background: #475569;
+
+    color: #f8fafc;
+
+    border: 1px solid #64748b;
+    border-radius: 5px;
+
+    font-family: "third", monospace;
+    font-size: 0.68rem;
+}
+
+ul div button:hover {
+    background: #ef4444;
+
+    color: white;
+
+    border-color: #f87171;
+}
